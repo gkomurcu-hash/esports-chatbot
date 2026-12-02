@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Local vector index — rebuilt with: rmdir /s /q chroma_db && python build_index.py
+chroma_db/
+
+# Secrets / local config
+.env
+
+# Editor
+.vscode/
+
+# Node / Vue
+node_modules/
+frontend/dist/
+frontend/node_modules/
